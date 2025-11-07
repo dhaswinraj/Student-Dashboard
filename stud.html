@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Mini Dashboard</title>
+  <link rel="stylesheet" href="stud.css">
+</head>
+<body>
+  <h1>Student Dashboard</h1>
+
+  <div class="dashboard">
+
+      <h2>Profile Info</h2>
+      <input type="text" id="name" placeholder="Enter your name"><br><br>
+      <input type="number" id="birthYear" placeholder="Enter your birth year"><br><br>
+      <input type="text" id="city" placeholder="Enter your city"><br><br>
+      <button onclick="saveProfile()">Save Info</button>
+      <div class="output" id="profileOutput"></div>
+
+      <h2>Age & Eligibility</h2>
+      <button onclick="checkAge()">Check Age</button>
+      <div class="output" id="ageOutput"></div>
+
+      <h2>Greeting</h2>
+      <button onclick="showGreeting()">Show Greeting</button>
+      <div class="output" id="greetOutput"></div>
+
+      <h2>Mini Calculator</h2>
+      <input type="number" id="num1" placeholder="Enter first number">
+      <input type="number" id="num2" placeholder="Enter second number">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">*</button>
+      <button onclick="calculate('/')">/</button>
+      <div class="output" id="calcOutput"></div>
+
+      <h2>Motivational Quote</h2>
+      <button onclick="showQuote()">Show Quote</button>
+      <div class="quote" id="quoteOutput"></div>
+
+      <h2>View JSON Data</h2>
+      <button onclick="viewJSON()">View Profile JSON</button>
+      <div class="output" id="jsonOutput"></div>
+  </div>
+  <script src="stud1.js"></script>
+</body>
+</html>
